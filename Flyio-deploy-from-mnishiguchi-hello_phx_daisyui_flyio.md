@@ -1,6 +1,6 @@
 ## Elixir
 
-I tested with the following versions.
+- tested with the following versions.
 
 ```
 elixir          1.13.4-otp-24
@@ -11,9 +11,7 @@ erlang          24.3.4
 
 https://hexdocs.pm/phoenix/fly.html#installing-the-fly-io-cli
 
-## Clone the [mnishiguchi/hello_phx_daisyui_flyio] project
-
-[mnishiguchi/hello_phx_daisyui_flyio]: https://github.com/mnishiguchi/hello_phx_daisyui_flyio
+## Clone this project
 
 ```
 cd path/to/your/workspace
