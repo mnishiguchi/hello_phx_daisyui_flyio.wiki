@@ -94,6 +94,10 @@ If you need something else, post on our community forum at https://community.fly
 When you're ready to deploy, use 'fly deploy --remote-only'.
 ```
 
+Probably it is a good idea to copy and save the output.
+
+> Save your credentials in a secure place, you won't be able to see them again!
+
 ## Add nodejs to Dockerfile before the deploy
 
 - Nodejs is required so we can use `npm` commands
