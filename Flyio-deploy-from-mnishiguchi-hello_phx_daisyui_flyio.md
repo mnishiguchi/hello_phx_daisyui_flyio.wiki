@@ -99,7 +99,7 @@ When you're ready to deploy, use 'fly deploy --remote-only'.
 - Nodejs is required so we can use `npm` commands
 - See: https://github.com/mnishiguchi/hello_phx_daisyui_flyio/commit/2b4072f7f105e8dc2c2ec95702cf59b34cac82d0
 
-```Dockerfile
+```diff
   # install build dependencies
   RUN apt-get update -y && apt-get install -y build-essential git \
 +     && apt-get install -y curl \
